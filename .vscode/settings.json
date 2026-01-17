@@ -1,0 +1,6 @@
+{
+  "jest.jestCommandLine": "npm test --",
+  "console-ninja.enabled": true,
+  "console-ninja.showOnStartup": true,
+  "CodeGPT.apiKey": "Ollama"
+}
